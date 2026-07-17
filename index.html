@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Forscher-Akademie — Kita-Vorbereitungskurs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=9">
+</head>
+<body>
+
+<button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-icon">🧭</span>
+      <span class="brand-text">Forscher-Akademie<br>Kita-Start</span>
+    </div>
+
+    <nav class="nav">
+      <button class="nav-item" data-route="welcome">💌 Willkommensbrief</button>
+      <button class="nav-item" data-route="schedule">🗓️ Tagesplan</button>
+      <button class="nav-item" data-route="tracker">📊 Sterne-Tracker</button>
+      <button class="nav-item" data-route="materials">🧰 Materialien</button>
+      <button class="nav-item" data-route="excursions">🎡 Ausflugsziele</button>
+
+      <button class="nav-item" data-route="lili-geschichte">📚 Geschichte</button>
+      <button class="nav-item" data-route="lili-sprache">🗣️ Sprache</button>
+      <button class="nav-item" data-route="lili-mathe">🔢 Mathe</button>
+      <button class="nav-item" data-route="lili-englisch">🇬🇧 Englisch</button>
+      <button class="nav-item" data-route="lili-kreativ">🎨 Kreativ & Ausmalen</button>
+      <button class="nav-item" data-route="lili-naturwissen">🌱 Naturwissen</button>
+
+      <button class="nav-item" data-route="closing">🎉 Abschluss</button>
+    </nav>
+
+    <div class="session-counter" id="sessionCounter">🐢 Forscherkind: <strong>0 ⭐</strong></div>
+    <button class="print-btn" id="printAllBtn">🖨️ Alles drucken</button>
+  </aside>
+
+  <main class="content" id="content"></main>
+</div>
+
+<div id="printArea" class="print-only"></div>
+
+<script src="js/data.js?v=6"></script>
+<script src="js/app.js?v=6"></script>
+</body>
+</html>
